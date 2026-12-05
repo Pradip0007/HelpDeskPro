@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HelpDeskPro.Api/HelpDeskPro.Api.csproj" />
+    <Project Path="src/HelpDeskPro.AppHost/HelpDeskPro.AppHost.csproj" />
+    <Project Path="src/HelpDeskPro.Application/HelpDeskPro.Application.csproj" />
+    <Project Path="src/HelpDeskPro.Domain/HelpDeskPro.Domain.csproj" />
+    <Project Path="src/HelpDeskPro.Infrastructure/HelpDeskPro.Infrastructure.csproj" />
+    <Project Path="src/HelpDeskPro.ServiceDefaults/HelpDeskPro.ServiceDefaults.csproj" />
+    <Project Path="src/HelpDeskPro.Worker/HelpDeskPro.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HelpDeskPro.IntegrationTests/HelpDeskPro.IntegrationTests.csproj" />
+    <Project Path="tests/HelpDeskPro.UnitTests/HelpDeskPro.UnitTests.csproj" />
+  </Folder>
+</Solution>

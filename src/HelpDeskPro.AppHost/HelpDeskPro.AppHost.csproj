@@ -1,0 +1,16 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.4.6">
+
+  <ItemGroup>
+    <ProjectReference Include="..\HelpDeskPro.Api\HelpDeskPro.Api.csproj" />
+    <ProjectReference Include="..\HelpDeskPro.Worker\HelpDeskPro.Worker.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>7ae8a3c1-adb6-4275-9c5e-67bace14c4be</UserSecretsId>
+  </PropertyGroup>
+
+</Project>
