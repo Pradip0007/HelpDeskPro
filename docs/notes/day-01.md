@@ -1,0 +1,1 @@
+one example each of value vs reference, boxing, string immutability, const vs readonly, and why the state machine is inside Ticket.
